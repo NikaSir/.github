@@ -2,7 +2,7 @@
 
 This repository contains the default community health and engineering-standard files used across public repositories owned by `NikaSir`.
 
-The current required specialized-panel contract is `NIKAS_SPECIALIZED_PANEL_UI_STANDARD.md` v2.2 together with `docs/NIKAS_PANEL_NAVIGATION_CONTRACT.md` v1.2 and its declared companion contracts. `.nikas-ui-standard.json` pins the reviewed canonical revision in `NikaSir/ha-contract-generated-ui`; the local checker verifies the mirrored documents, hashes, lifecycle rules and locked connection geometry against that declaration.
+The current required specialized-panel contract is `NIKAS_SPECIALIZED_PANEL_UI_STANDARD.md` v2.2 together with `docs/NIKAS_PANEL_NAVIGATION_CONTRACT.md` v1.3 and its declared companion contracts. `.nikas-ui-standard.json` pins the reviewed canonical revision in `NikaSir/ha-contract-generated-ui`; the local checker verifies the mirrored documents, hashes, lifecycle rules and locked connection geometry against that declaration.
 
 ## Purpose
 
@@ -23,9 +23,10 @@ The goal is to keep contribution, support, security, issue, pull-request, reposi
 - `.github/ISSUE_TEMPLATE/` — structured bug and feature request forms.
 - `REPOSITORY_STANDARD.md` — common repository structure and publication expectations.
 - `SPECIALIZED_PANEL_UI_STANDARD.md` — mandatory mobile-first navigation/application-shell contract for integration-owned Home Assistant panels.
-- `docs/NIKAS_PANEL_NAVIGATION_CONTRACT.md` — canonical route ownership and source-route hand-off rules.
+- `docs/NIKAS_PANEL_NAVIGATION_CONTRACT.md` — canonical route ownership and immediate-parent title navigation.
 - `docs/NIKAS_PANEL_LIFECYCLE_CONTRACT.md` — registration, unavailable-state and recovery requirements.
 - `docs/NIKAS_CONNECTION_DECORATION_CONTRACT.md` — locked connection-plaque and blue-corner geometry.
+- `docs/NIKAS_HERO_HEADER_CONTRACT.md` — connection and freshness indicators in operational cards.
 - `docs/NIKAS_REFRESH_ACTION_CONTRACT.md` — truthful refresh feedback and stable-render behavior.
 - `docs/NIKAS_HACS_PUBLICATION_CONTRACT.md` — HACS delivery and release identity requirements.
 - `docs/NIKAS_ENGINEERING_KNOWLEDGE_BASE.md` — reviewed implementation lessons bound to the normative baseline.
