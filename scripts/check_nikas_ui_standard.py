@@ -28,8 +28,8 @@ def main() -> None:
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     require(config.get("version") == "2.2", "NikaS UI standard version must be 2.2")
     require(
-        config.get("navigation_contract_version") == "1.2",
-        "NikaS navigation contract version must be 1.2",
+        config.get("navigation_contract_version") == "1.3",
+        "NikaS navigation contract version must be 1.3",
     )
 
     standard_path = config.get("standard_path", "docs/NIKAS_SPECIALIZED_PANEL_UI_STANDARD.md")
@@ -77,12 +77,25 @@ def main() -> None:
         "geometry_overrides_allowed": False, "pointer_events": "none", "aria_hidden": True,
     }
     require(config.get("blue_corner_reference") == expected_corner, "blue corner token drift")
+    hero = config.get("hero_header_contract", {})
+    require(hero.get("version") == "1.0", "Hero Header Contract must be v1.0")
+    require(hero.get("status") == "required_when_present", "Hero applicability drift")
+    require(hero.get("geometry_authority") == "connection_decoration_contract", "Hero must preserve accepted geometry authority")
+    require(hero.get("path") == "docs/NIKAS_HERO_HEADER_CONTRACT.md", "Hero path drift")
+    require(hero.get("implementation_status") == "panel_acceptance_required", "Hero publication must not certify panel acceptance")
+    hero_text = read_relative(hero["path"])
+    require(hashlib.sha256(hero_text.encode("utf-8")).hexdigest() == hero.get("sha256"), "Hero contract hash drift")
+    require("NIKAS_HERO_HEADER_CONTRACT.md" in standard, "UI standard must bind Hero contract")
     navigation_contract = read_relative(config["navigation_contract_path"])
     navigation_digest = hashlib.sha256(navigation_contract.encode("utf-8")).hexdigest()
     require(
         navigation_digest == config.get("navigation_contract_sha256"),
         "local NikaS navigation contract is not the canonical copy",
     )
+    refresh = config["refresh_action_feedback"]
+    refresh_contract = read_relative(refresh["path"])
+    refresh_digest = hashlib.sha256(refresh_contract.encode("utf-8")).hexdigest()
+    require(refresh_digest == refresh.get("sha256"), "Refresh Action contract hash drift")
     frontend_delivery_path = config.get("frontend_delivery_path")
     if frontend_delivery_path:
         frontend_delivery = read_relative(frontend_delivery_path)
@@ -95,16 +108,13 @@ def main() -> None:
             "frontend delivery standard retains the superseded 28px icon rule",
         )
     for clause in (
-        "Center title plaque — return to the source NikaS base panel",
-        'sessionStorage["nikas.specialized.source_route.v1"]',
-        "return_to",
+        "Center title plaque — open the immediate parent",
+        "parent_route",
+        "/home/overview",
         "history.pushState()",
         "history.back()",
-        "Capture precedence is:",
-        "exact form `UI vX.Y.Z`",
+        "exact form `UI vX.Y.Z / A.B.C`",
         "focus state and pressed response",
-        "same click/keyboard handler",
-        "Ambient shell synchronization",
         "Data truth and command safety",
         "Production bundle and version coherence",
         "Home Assistant host boundary",
@@ -115,8 +125,6 @@ def main() -> None:
         "never displays the Home Assistant refresh spinner",
         "Five destinations, as used by Keenetic, conform to this limit.",
         "Build-time shell source",
-        "/dashboard-house-v13/home",
-        "/dashboard-rooms-v11/rooms",
         "Peer-device status lamps — Stark SolarPower reference",
         "red overrides orange, orange overrides green",
         "Unchanged lamp state produces no DOM write.",
@@ -154,11 +162,9 @@ def main() -> None:
         "/dashboard-actions/home",
         "/dashboard-infrastructure/overview",
         "/starline",
-        "nikas.specialized.source_route_at.v1",
-        "same click/keyboard handler",
-        "Both hand-off values are required",
-        "timestamp from the future",
-        "partial storage write is rolled back",
+        "The title opens exactly one declared parent level.",
+        "must never choose or override the title destination.",
+        "Self-parent references and cycles are invalid.",
         "A missing, orphaned or mismatched public route is a blocking defect.",
     ):
         require(clause in navigation_contract, f"canonical navigation clause missing: {clause}")
