@@ -1,0 +1,70 @@
+{
+  "schema": "nikas-branch-archive-v1",
+  "repository": "NikaSir/.github",
+  "created_date": "2026-12-20",
+  "group": "B",
+  "archive_branch": "archive/group-b-2026-12-20",
+  "warning": "Архив исходных Git-коммитов. Не сливать с main. Не удалять без независимого git bundle.",
+  "branches": [
+    {
+      "name": "codex/fleet-maintenance-20260914",
+      "sha": "3191e5bfab136f6b34ff657f117ddc508ad4403a",
+      "merged_pr": 13,
+      "squash_merge_sha": "e727728d3bda7d8d137627070ed611c0042684fc"
+    },
+    {
+      "name": "codex/nikas-repository-contract-v1",
+      "sha": "afe02a3ef870f46e90405fc9aa3aefd40e5ef23e",
+      "merged_pr": 11,
+      "squash_merge_sha": "b7dbebc56d2765ce8438fa4e1969c435c7c41be5"
+    },
+    {
+      "name": "docs/nikas-ui-standard-v1.6",
+      "sha": "9a14b0b1b4ac4f0558f54ac73ec7b943f1d7c8a9",
+      "merged_pr": 8,
+      "squash_merge_sha": "5fc0afa109382b750d9a88d3040c8df9b5d04cc6"
+    },
+    {
+      "name": "fix/a19-sync-standards-mirror",
+      "sha": "76d1165dfaf4f2a356ac7e140488c92738016c20",
+      "merged_pr": 12,
+      "squash_merge_sha": "4c3fe20c2ee2aaa2ce82e3255930656be4a22ea7"
+    },
+    {
+      "name": "nikas-integration-panel-template-v1",
+      "sha": "f4c9c391e8b9e088b083e8d3e93eea47493b9115",
+      "merged_pr": 4,
+      "squash_merge_sha": "4bd343ec6f0bfcef7149546dfc2ff8df7099850d"
+    },
+    {
+      "name": "specialized-panel-frontend-release-standard",
+      "sha": "4226c3006e96a7cf25b83ec50aca8337ea404f9b",
+      "merged_pr": 3,
+      "squash_merge_sha": "57e74b032870e303a405d4e30ee706d01dd61a2a"
+    },
+    {
+      "name": "specialized-panel-ui-standard",
+      "sha": "87b2cad9be72f1742cc93fe342a61576e255d903",
+      "merged_pr": 1,
+      "squash_merge_sha": "cf561cac1643f87ce5665a7006608907bb632812"
+    },
+    {
+      "name": "specialized-panel-ui-standard-v1.2",
+      "sha": "e0d2dfe06b709cd8ab62a569429d4bc38d831c44",
+      "merged_pr": 2,
+      "squash_merge_sha": "694a1779c550ff08060e6bfdc0a4ef092b2084d8"
+    },
+    {
+      "name": "standards/nikas-v2.2-mirror",
+      "sha": "bf2d0809992e795b429cc2e1d7d114b2281f9008",
+      "merged_pr": 10,
+      "squash_merge_sha": "e0b171fea239ca4c4f1b3b9427f84c34784f3a61"
+    },
+    {
+      "name": "standards/specialized-panel-ui-v1-5",
+      "sha": "c028370328115a5985d94f86224f9ec43d725d39",
+      "merged_pr": 7,
+      "squash_merge_sha": "f91e5d3a8553a50f908db77bd6df160de8021fd7"
+    }
+  ]
+}

@@ -1,8 +1,0 @@
-{
-  "archived": true,
-  "adoption_allowed": false,
-  "reason": "Superseded pre-Shell-v2 example",
-  "standard_version": "2.2",
-  "navigation_contract_version": "1.2",
-  "canonical_source": "NikaSir/ha-contract-generated-ui/templates/shell_v2/nikas-specialized-shell.js"
-}
