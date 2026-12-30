@@ -1,8 +1,8 @@
 {
-  "contract_version": "1.0",
+  "contract_version": "1.1",
   "canonical_repository": "NikaSir/ha-contract-generated-ui",
   "canonical_path": "docs/NIKAS_REPOSITORY_CONTRACT.md",
   "local_path": "NIKAS_REPOSITORY_CONTRACT.md",
-  "sha256": "106f5fa7b799dcca09357055610b7b7736cdd6a4dd19886c9d6e15db16841b05",
-  "canonical_revision": "0cf8e7c19f2db1b0eccbbf30465f167c15858c24"
+  "sha256": "c42938102df3c12633ad6370b5e570d52bc32f7c2c6a03179766cc2e8f6ea65c",
+  "canonical_revision": "ba8b3bcbcc488dd8458d22877476f1bca053b191"
 }
