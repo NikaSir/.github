@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-30
+
+- Synchronize Repository Contract v1.1 and §9.1 CI dependency policy from the reviewed canonical commit ba8b3bcbcc488dd8458d22877476f1bca053b191 (PR #209).
+- Update the pinned source metadata and mirror checker. UI and other standards, existing enforcement, and product versions are unchanged.
+
 ## 2026-09-14
 
 - Added repository ownership, weekly GitHub Actions dependency updates and editor/cache defaults.

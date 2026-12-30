@@ -10,8 +10,9 @@ The goal is to keep contribution, support, security, issue, pull-request, reposi
 
 ## Defaults and shared standards provided
 
-- `NIKAS_REPOSITORY_CONTRACT.md` — mirror of the canonical repository contract
-  for factual delivery, data quality, commands, lifecycle and validation evidence.
+- `NIKAS_REPOSITORY_CONTRACT.md` — mirror of the canonical repository contract v1.1
+  for factual delivery, data quality, commands, lifecycle, validation evidence
+  and controlled Home Assistant test dependency changes.
   Canonical schema, tooling and adoption registry are maintained in
   `NikaSir/ha-contract-generated-ui`; see the contract's adoption sequence.
 - `CONTRIBUTING.md` — contribution and change-control rules.
