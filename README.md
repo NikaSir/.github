@@ -13,8 +13,13 @@ The goal is to keep contribution, support, security, issue, pull-request, reposi
 - `NIKAS_REPOSITORY_CONTRACT.md` — mirror of the canonical repository contract v1.1
   for factual delivery, data quality, commands, lifecycle, validation evidence
   and controlled Home Assistant test dependency changes.
-  Canonical schema, tooling and adoption registry are maintained in
-  `NikaSir/ha-contract-generated-ui`; see the contract's adoption sequence.
+  The reviewed canonical revision is pinned in `.nikas-repository-contract-source.json`.
+  [Inspector 1.1.0 and factual profile schema v2](https://github.com/NikaSir/ha-contract-generated-ui/blob/320b2ed7af7c1bfabba288cba6f277cfa973d180/docs/NIKAS_CI_DEPENDENCY_INSPECTION.md)
+  now evaluate CI-DEP-01–07 offline; schema v1 profiles remain readable, with
+  the new requirements `not_verified` until applicable evidence is recorded.
+  Canonical schema, tooling and adoption registry remain in
+  `NikaSir/ha-contract-generated-ui`; they are not duplicated in this mirror.
+  Passing schema validation or a mirror check is not consumer compliance.
 - `CONTRIBUTING.md` — contribution and change-control rules.
 - `SECURITY.md` — responsible vulnerability reporting.
 - `SUPPORT.md` — support and diagnostic expectations.
